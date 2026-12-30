@@ -10,13 +10,13 @@ My research brings experimental biology together with computational approaches t
 
 | Project | What it demonstrates | Try it |
 | --- | --- | --- |
-| [Know Before You Go](https://github.com/hkarner/know-before-you-go) | Public environmental data ingestion, validation, provenance, geographic search, visualization and scheduled refreshes | [Live explorer](https://know-before-you-go-ca.vercel.app/) |
-| [Makeup Compass](https://github.com/hkarner/makeup-compass) | Rule-based recommendations, privacy-conscious design, regression testing and browser-based interaction | [Browser version](https://makeup-compass-review.vercel.app/) |
+| [Know Before You Go](https://github.com/hkarner/know-before-you-go) | Public environmental data ingestion, validation, provenance, geographic search, visualization and configured scheduled refresh workflows | [Live explorer](https://know-before-you-go-ca.vercel.app/) |
+| [Makeup Compass](https://github.com/hkarner/makeup-compass) | Rule-based recommendations, regression testing and local browser-based interaction | [Browser preview](https://makeup-compass-review.vercel.app/) |
 | [HK Advisory](https://github.com/hkarner/hk-advisory) | Scientific communication, responsive web design and modern web development | [Website](https://hk-advisory-vert.vercel.app/) |
 
 ## Computational learning portfolio
 
-I'm building hands-on, synthetic-data projects to deepen my own coding skills and bridge experimental and computational science. These are learning projects in progress, rather than completed applications.
+I'm working through hands-on, synthetic-data projects to deepen my own scientific computing skills and bridge experimental and computational science. I run, interpret, and refine guided exercises; the planned capstone applications are not yet completed.
 
 - **SeqScope** — RNA-seq quality control, visualization and experimental design
 - **AssayLab** — assay simulation, dose-response modeling and uncertainty
